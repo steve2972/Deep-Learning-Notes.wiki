@@ -1,3 +1,5 @@
+An implementation of a Multiheaded Self-Attention Layer. The code may be edited to regular attention by adjusting `def call(inputs)` to `def call(q, k, v)` and adjusting the below `query`, `key`, and `value` variables to match the inputs accordingly.
+
 ```python
 class MultiHeadAttention(tf.keras.layers.Layer):
     def __init__(self, embedding_dim, num_heads=8):
